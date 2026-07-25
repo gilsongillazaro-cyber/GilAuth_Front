@@ -1,0 +1,75 @@
+.cadastro {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+p{
+  width:100;
+text-align:center;
+}
+p a{
+  color:rgb(0, 255, 0);
+  text-transform:UpperCase;
+  text-decoration:none;
+}
+.cadastro form {
+  box-shadow: 0 0 16px lightgray;
+  border-radius: 20pt;
+  padding: 10px;
+  width: 40%;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  gap:10px;
+
+  flex-direction: column;
+  text-align: left;
+}
+.cadastro form h3 {
+  text-align: left;
+  width: 100%;
+  text-transform: capitalize;
+  font-size: 35px;
+}
+.cadastro form input {
+  width: 90%;
+  font-size: 16px;
+  border: none;
+  padding: 10px;
+  height: 40px;
+  outline-color: green;
+  border-radius: 5pt;
+}
+.cadastro form button {
+  width: 70%;
+  height: 40px;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(45deg, blue, rgb(0, 255, 0));
+  font-weight: bold;
+  border-radius: 20pt;
+  border: none;
+}
+
+@media (max-width: 1000px) {
+  .cadastro form {
+    width: 40%;
+  }
+}
+@media (max-width: 650px) {
+  .cadastro form {
+    width: 60%;
+  }
+}
+@media (max-width: 450px) {
+  .cadastro form {
+    width: 80%;
+  }
+}
+@media (max-width: 350px) {
+  .cadastro form {
+    width: 90%;
+  }
+}
